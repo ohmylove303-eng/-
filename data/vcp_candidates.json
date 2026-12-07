@@ -1,5 +1,13 @@
 {
-  "timestamp": "2026-12-06T17:47:23.555258",
-  "candidates": [],
-  "count": 0
+  "timestamp": "2026-12-07T22:45:22.863788",
+  "candidates": [
+    {
+      "ticker": "AAPL",
+      "price": 349.46,
+      "from_52w_high": -2.53,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    }
+  ],
+  "count": 1
 }
