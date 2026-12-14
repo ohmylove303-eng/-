@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-13T01:09:36.832583",
+  "last_updated": "2026-12-14T00:50:50.062692",
   "smart_money": {
-    "total_recommendations": 420,
+    "total_recommendations": 419,
     "active": 24,
-    "successful": 141,
-    "failed": 255,
-    "hit_rate": 35.6,
+    "successful": 129,
+    "failed": 266,
+    "hit_rate": 32.7,
     "avg_return": NaN,
     "best_pick": {
-      "ticker": "EPAM",
-      "return_pct": 59.17
+      "ticker": "PAYC",
+      "return_pct": 76.38
     },
     "worst_pick": {
-      "ticker": "ALB",
-      "return_pct": -63.54
+      "ticker": "ORCL",
+      "return_pct": -50.06
     },
     "history": [
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-26",
+        "recommended_date": "2026-12-13",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 17,
+        "days_held": 1,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -31,11 +31,11 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-26",
+        "recommended_date": "2026-12-13",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 17,
+        "days_held": 1,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
@@ -43,11 +43,11 @@
       {
         "ticker": "COP",
         "name": "ConocoPhillips",
-        "recommended_date": "2026-11-26",
+        "recommended_date": "2026-12-13",
         "recommended_price": 150.8,
         "target_price": 0,
         "current_price": 128.37,
-        "days_held": 17,
+        "days_held": 1,
         "return_pct": -14.87,
         "target_hit": false,
         "status": "failed"
@@ -55,71 +55,23 @@
       {
         "ticker": "ALLE",
         "name": "Allegion plc",
-        "recommended_date": "2026-11-26",
+        "recommended_date": "2026-12-13",
         "recommended_price": 178.98,
         "target_price": 0,
         "current_price": 186.15,
-        "days_held": 17,
+        "days_held": 1,
         "return_pct": 4.01,
-        "target_hit": false,
-        "status": "active"
-      },
-      {
-        "ticker": "CME",
-        "name": "CME Group Inc.",
-        "recommended_date": "2026-11-26",
-        "recommended_price": 305.71,
-        "target_price": 0,
-        "current_price": 314.63,
-        "days_held": 17,
-        "return_pct": 2.92,
-        "target_hit": false,
-        "status": "active"
-      },
-      {
-        "ticker": "DVN",
-        "name": "Devon Energy Corporation",
-        "recommended_date": "2026-11-26",
-        "recommended_price": 51.39,
-        "target_price": 0,
-        "current_price": 40.91,
-        "days_held": 17,
-        "return_pct": -20.39,
-        "target_hit": false,
-        "status": "failed"
-      },
-      {
-        "ticker": "EOG",
-        "name": "EOG Resources, Inc.",
-        "recommended_date": "2026-11-26",
-        "recommended_price": 163.03,
-        "target_price": 0,
-        "current_price": 140.0,
-        "days_held": 17,
-        "return_pct": -14.13,
-        "target_hit": false,
-        "status": "failed"
-      },
-      {
-        "ticker": "AMT",
-        "name": "American Tower Corporation",
-        "recommended_date": "2026-11-26",
-        "recommended_price": 188.97,
-        "target_price": 0,
-        "current_price": 189.2,
-        "days_held": 17,
-        "return_pct": 0.12,
         "target_hit": false,
         "status": "active"
       },
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -127,11 +79,11 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
@@ -139,11 +91,11 @@
       {
         "ticker": "COP",
         "name": "ConocoPhillips",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 150.8,
         "target_price": 0,
         "current_price": 128.37,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": -14.87,
         "target_hit": false,
         "status": "failed"
@@ -151,11 +103,11 @@
       {
         "ticker": "ALLE",
         "name": "Allegion plc",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 178.98,
         "target_price": 0,
         "current_price": 186.15,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": 4.01,
         "target_hit": false,
         "status": "active"
@@ -163,11 +115,11 @@
       {
         "ticker": "CME",
         "name": "CME Group Inc.",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 305.71,
         "target_price": 0,
         "current_price": 314.63,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": 2.92,
         "target_hit": false,
         "status": "active"
@@ -175,11 +127,11 @@
       {
         "ticker": "DVN",
         "name": "Devon Energy Corporation",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 51.39,
         "target_price": 0,
         "current_price": 40.91,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": -20.39,
         "target_hit": false,
         "status": "failed"
@@ -187,11 +139,11 @@
       {
         "ticker": "EOG",
         "name": "EOG Resources, Inc.",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 163.03,
         "target_price": 0,
         "current_price": 140.0,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": -14.13,
         "target_hit": false,
         "status": "failed"
@@ -199,11 +151,11 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 188.97,
         "target_price": 0,
         "current_price": 189.2,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": 0.12,
         "target_hit": false,
         "status": "active"
@@ -211,11 +163,11 @@
       {
         "ticker": "CI",
         "name": "The Cigna Group",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 306.95,
         "target_price": 0,
         "current_price": 258.95,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": -15.64,
         "target_hit": false,
         "status": "failed"
@@ -223,11 +175,11 @@
       {
         "ticker": "ELV",
         "name": "Elevance Health, Inc.",
-        "recommended_date": "2026-11-25",
+        "recommended_date": "2026-12-12",
         "recommended_price": 439.95,
         "target_price": 0,
         "current_price": 369.68,
-        "days_held": 18,
+        "days_held": 2,
         "return_pct": -15.97,
         "target_hit": false,
         "status": "failed"
@@ -235,11 +187,11 @@
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -247,11 +199,11 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
@@ -259,11 +211,11 @@
       {
         "ticker": "COP",
         "name": "ConocoPhillips",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 150.8,
         "target_price": 0,
         "current_price": 128.37,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": -14.87,
         "target_hit": false,
         "status": "failed"
@@ -271,11 +223,11 @@
       {
         "ticker": "ALLE",
         "name": "Allegion plc",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 178.98,
         "target_price": 0,
         "current_price": 186.15,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": 4.01,
         "target_hit": false,
         "status": "active"
@@ -283,11 +235,11 @@
       {
         "ticker": "CME",
         "name": "CME Group Inc.",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 305.71,
         "target_price": 0,
         "current_price": 314.63,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": 2.92,
         "target_hit": false,
         "status": "active"
@@ -295,11 +247,11 @@
       {
         "ticker": "DVN",
         "name": "Devon Energy Corporation",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 51.39,
         "target_price": 0,
         "current_price": 40.91,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": -20.39,
         "target_hit": false,
         "status": "failed"
@@ -307,11 +259,11 @@
       {
         "ticker": "EOG",
         "name": "EOG Resources, Inc.",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 163.03,
         "target_price": 0,
         "current_price": 140.0,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": -14.13,
         "target_hit": false,
         "status": "failed"
@@ -319,11 +271,11 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 188.97,
         "target_price": 0,
         "current_price": 189.2,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": 0.12,
         "target_hit": false,
         "status": "active"
@@ -331,11 +283,11 @@
       {
         "ticker": "CI",
         "name": "The Cigna Group",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 306.95,
         "target_price": 0,
         "current_price": 258.95,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": -15.64,
         "target_hit": false,
         "status": "failed"
@@ -343,11 +295,11 @@
       {
         "ticker": "ELV",
         "name": "Elevance Health, Inc.",
-        "recommended_date": "2026-11-24",
+        "recommended_date": "2026-12-11",
         "recommended_price": 439.95,
         "target_price": 0,
         "current_price": 369.68,
-        "days_held": 19,
+        "days_held": 3,
         "return_pct": -15.97,
         "target_hit": false,
         "status": "failed"
@@ -355,11 +307,11 @@
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -367,11 +319,11 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
@@ -379,11 +331,11 @@
       {
         "ticker": "COP",
         "name": "ConocoPhillips",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 150.8,
         "target_price": 0,
         "current_price": 128.37,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": -14.87,
         "target_hit": false,
         "status": "failed"
@@ -391,11 +343,11 @@
       {
         "ticker": "ALLE",
         "name": "Allegion plc",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 178.98,
         "target_price": 0,
         "current_price": 186.15,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": 4.01,
         "target_hit": false,
         "status": "active"
@@ -403,11 +355,11 @@
       {
         "ticker": "CME",
         "name": "CME Group Inc.",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 305.71,
         "target_price": 0,
         "current_price": 314.63,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": 2.92,
         "target_hit": false,
         "status": "active"
@@ -415,11 +367,11 @@
       {
         "ticker": "DVN",
         "name": "Devon Energy Corporation",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 51.39,
         "target_price": 0,
         "current_price": 40.91,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": -20.39,
         "target_hit": false,
         "status": "failed"
@@ -427,11 +379,11 @@
       {
         "ticker": "EOG",
         "name": "EOG Resources, Inc.",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 163.03,
         "target_price": 0,
         "current_price": 140.0,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": -14.13,
         "target_hit": false,
         "status": "failed"
@@ -439,11 +391,11 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 188.97,
         "target_price": 0,
         "current_price": 189.2,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": 0.12,
         "target_hit": false,
         "status": "active"
@@ -451,11 +403,11 @@
       {
         "ticker": "CI",
         "name": "The Cigna Group",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 306.95,
         "target_price": 0,
         "current_price": 258.95,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": -15.64,
         "target_hit": false,
         "status": "failed"
@@ -463,11 +415,11 @@
       {
         "ticker": "ELV",
         "name": "Elevance Health, Inc.",
-        "recommended_date": "2026-11-23",
+        "recommended_date": "2026-12-10",
         "recommended_price": 439.95,
         "target_price": 0,
         "current_price": 369.68,
-        "days_held": 20,
+        "days_held": 4,
         "return_pct": -15.97,
         "target_hit": false,
         "status": "failed"
@@ -475,11 +427,11 @@
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -487,11 +439,11 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
@@ -499,11 +451,11 @@
       {
         "ticker": "COP",
         "name": "ConocoPhillips",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 150.8,
         "target_price": 0,
         "current_price": 128.37,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": -14.87,
         "target_hit": false,
         "status": "failed"
@@ -511,11 +463,11 @@
       {
         "ticker": "ALLE",
         "name": "Allegion plc",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 178.98,
         "target_price": 0,
         "current_price": 186.15,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": 4.01,
         "target_hit": false,
         "status": "active"
@@ -523,11 +475,11 @@
       {
         "ticker": "CME",
         "name": "CME Group Inc.",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 305.71,
         "target_price": 0,
         "current_price": 314.63,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": 2.92,
         "target_hit": false,
         "status": "active"
@@ -535,11 +487,11 @@
       {
         "ticker": "DVN",
         "name": "Devon Energy Corporation",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 51.39,
         "target_price": 0,
         "current_price": 40.91,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": -20.39,
         "target_hit": false,
         "status": "failed"
@@ -547,11 +499,11 @@
       {
         "ticker": "EOG",
         "name": "EOG Resources, Inc.",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 163.03,
         "target_price": 0,
         "current_price": 140.0,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": -14.13,
         "target_hit": false,
         "status": "failed"
@@ -559,11 +511,11 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 188.97,
         "target_price": 0,
         "current_price": 189.2,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": 0.12,
         "target_hit": false,
         "status": "active"
@@ -571,11 +523,11 @@
       {
         "ticker": "CI",
         "name": "The Cigna Group",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 306.95,
         "target_price": 0,
         "current_price": 258.95,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": -15.64,
         "target_hit": false,
         "status": "failed"
@@ -583,11 +535,11 @@
       {
         "ticker": "ELV",
         "name": "Elevance Health, Inc.",
-        "recommended_date": "2026-11-22",
+        "recommended_date": "2026-12-08",
         "recommended_price": 439.95,
         "target_price": 0,
         "current_price": 369.68,
-        "days_held": 21,
+        "days_held": 6,
         "return_pct": -15.97,
         "target_hit": false,
         "status": "failed"
@@ -595,11 +547,11 @@
       {
         "ticker": "CCL",
         "name": "Carnival Corporation Ltd.",
-        "recommended_date": "2026-11-21",
+        "recommended_date": "2026-12-07",
         "recommended_price": 26.11,
         "target_price": 0,
         "current_price": 29.46,
-        "days_held": 22,
+        "days_held": 7,
         "return_pct": 12.83,
         "target_hit": false,
         "status": "success"
@@ -607,14 +559,62 @@
       {
         "ticker": "HAS",
         "name": "Hasbro, Inc.",
-        "recommended_date": "2026-11-21",
+        "recommended_date": "2026-12-07",
         "recommended_price": 117.44,
         "target_price": 0,
         "current_price": 118.85,
-        "days_held": 22,
+        "days_held": 7,
         "return_pct": 1.2,
         "target_hit": false,
         "status": "active"
+      },
+      {
+        "ticker": "COP",
+        "name": "ConocoPhillips",
+        "recommended_date": "2026-12-07",
+        "recommended_price": 150.8,
+        "target_price": 0,
+        "current_price": 128.37,
+        "days_held": 7,
+        "return_pct": -14.87,
+        "target_hit": false,
+        "status": "failed"
+      },
+      {
+        "ticker": "ALLE",
+        "name": "Allegion plc",
+        "recommended_date": "2026-12-07",
+        "recommended_price": 178.98,
+        "target_price": 0,
+        "current_price": 186.15,
+        "days_held": 7,
+        "return_pct": 4.01,
+        "target_hit": false,
+        "status": "active"
+      },
+      {
+        "ticker": "CME",
+        "name": "CME Group Inc.",
+        "recommended_date": "2026-12-07",
+        "recommended_price": 305.71,
+        "target_price": 0,
+        "current_price": 314.63,
+        "days_held": 7,
+        "return_pct": 2.92,
+        "target_hit": false,
+        "status": "active"
+      },
+      {
+        "ticker": "DVN",
+        "name": "Devon Energy Corporation",
+        "recommended_date": "2026-12-07",
+        "recommended_price": 51.39,
+        "target_price": 0,
+        "current_price": 40.91,
+        "days_held": 7,
+        "return_pct": -20.39,
+        "target_hit": false,
+        "status": "failed"
       }
     ]
   },
