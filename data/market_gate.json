@@ -1,17 +1,18 @@
 {
   "gate": "RED",
-  "score": 20,
+  "score": 24,
   "action": "Cash is King / Short / Hedging",
   "reasons": [
     "[SPY] Price < MA200 (Long-term Downtrend)",
     "[SPY] MA50 > MA200 (Golden Cross Alignment)",
     "[QQQ] Price < MA200 (Long-term Downtrend)",
+    "[QQQ] Price > MA20 (Short-term Momentum)",
     "[VIX] VIX is falling (Below MA20)"
   ],
-  "timestamp": "2026-12-16T19:30:02.528804",
+  "timestamp": "2026-12-17T15:46:22.146597",
   "indices": {
-    "SPY": 697.39,
-    "QQQ": 639.83,
-    "VIX": 23.46
+    "SPY": 712.17,
+    "QQQ": 658.89,
+    "VIX": 21.27
   }
 }
