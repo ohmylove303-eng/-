@@ -1,48 +1,69 @@
 {
-  "timestamp": "2026-12-27T16:05:17.963175",
+  "timestamp": "2026-12-28T19:59:58.396418",
   "candidates": [
     {
+      "ticker": "AMZN",
+      "price": 273.85,
+      "from_52w_high": -3.58,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    },
+    {
       "ticker": "META",
-      "price": 736.89,
-      "from_52w_high": -5.16,
+      "price": 728.75,
+      "from_52w_high": -6.21,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    },
+    {
+      "ticker": "PLTR",
+      "price": 206.98,
+      "from_52w_high": -0.99,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "NET",
-      "price": 396.92,
-      "from_52w_high": -0.27,
+      "price": 392.35,
+      "from_52w_high": -1.42,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
-      "ticker": "SNOW",
-      "price": 298.45,
-      "from_52w_high": -19.1,
+      "ticker": "CRWD",
+      "price": 257.75,
+      "from_52w_high": -7.57,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    },
+    {
+      "ticker": "PANW",
+      "price": 498.44,
+      "from_52w_high": -0.5,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 289.42,
-      "from_52w_high": -4.4,
+      "price": 288.35,
+      "from_52w_high": -4.76,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "REGN",
-      "price": 1049.51,
-      "from_52w_high": -1.03,
+      "price": 1043.81,
+      "from_52w_high": -1.57,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "URI",
-      "price": 1139.31,
-      "from_52w_high": -4.79,
+      "price": 1134.68,
+      "from_52w_high": -5.17,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 6
+  "count": 9
 }
