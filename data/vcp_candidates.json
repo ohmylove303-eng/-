@@ -1,66 +1,66 @@
 {
-  "timestamp": "2026-12-28T19:59:58.396418",
+  "timestamp": "2026-12-29T17:07:17.393270",
   "candidates": [
     {
       "ticker": "AMZN",
-      "price": 273.85,
-      "from_52w_high": -3.58,
+      "price": 272.86,
+      "from_52w_high": -3.93,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "META",
-      "price": 728.75,
-      "from_52w_high": -6.21,
+      "price": 725.01,
+      "from_52w_high": -6.69,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PLTR",
-      "price": 206.98,
-      "from_52w_high": -0.99,
+      "price": 208.54,
+      "from_52w_high": -0.24,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "NET",
-      "price": 392.35,
-      "from_52w_high": -1.42,
+      "price": 398.91,
+      "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "CRWD",
-      "price": 257.75,
-      "from_52w_high": -7.57,
+      "price": 263.32,
+      "from_52w_high": -5.57,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PANW",
-      "price": 498.44,
-      "from_52w_high": -0.5,
+      "price": 509.12,
+      "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 288.35,
-      "from_52w_high": -4.76,
+      "price": 294.16,
+      "from_52w_high": -2.84,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "REGN",
-      "price": 1043.81,
-      "from_52w_high": -1.57,
+      "price": 1046.73,
+      "from_52w_high": -1.3,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "URI",
-      "price": 1134.68,
-      "from_52w_high": -5.17,
+      "price": 1133.5,
+      "from_52w_high": -5.27,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
