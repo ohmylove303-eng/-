@@ -1,66 +1,66 @@
 {
-  "timestamp": "2026-12-30T16:57:29.949233",
+  "timestamp": "2026-12-31T17:10:19.160671",
   "candidates": [
     {
       "ticker": "AMZN",
-      "price": 273.21,
-      "from_52w_high": -3.81,
+      "price": 268.07,
+      "from_52w_high": -5.62,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "META",
-      "price": 707.06,
-      "from_52w_high": -9.0,
+      "price": 695.29,
+      "from_52w_high": -10.52,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PLTR",
-      "price": 212.43,
-      "from_52w_high": 0.0,
+      "price": 208.27,
+      "from_52w_high": -2.19,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "NET",
-      "price": 424.3,
-      "from_52w_high": 0.0,
+      "price": 406.46,
+      "from_52w_high": -2.53,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "CRWD",
-      "price": 277.0,
-      "from_52w_high": -0.67,
+      "price": 267.03,
+      "from_52w_high": -4.24,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PANW",
-      "price": 531.01,
-      "from_52w_high": 0.0,
+      "price": 510.08,
+      "from_52w_high": -2.46,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 309.5,
-      "from_52w_high": 0.0,
+      "price": 298.19,
+      "from_52w_high": -2.04,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "SHOP",
-      "price": 177.23,
-      "from_52w_high": -1.53,
+      "price": 170.32,
+      "from_52w_high": -5.37,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
-      "ticker": "URI",
-      "price": 1122.02,
-      "from_52w_high": -6.23,
+      "ticker": "REGN",
+      "price": 1028.76,
+      "from_52w_high": -2.99,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
